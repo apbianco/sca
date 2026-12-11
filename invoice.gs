@@ -1,15 +1,10 @@
 ///////////////////////////////////////////////////////////////////////////////
 // Version: 2026-11-13T05:05+01:00 - BAS
 //
-// This validates the invoice sheet (more could be done BTW) and
-// sends an email with the required attached pieces.
+// This validates the invoice sheet and sends an email with the
+// required attached pieces.
 //
 // Important note on development and tests:
-// - Development: use Firefox only while inscriptions.sca@gmail.com is
-//   the only account that is connected
-// - Test: use Safari only while inscriptions.sca@gmail.com is
-//   the only account that is connected. Once an invoice has been generated,
-//   it's possible to debug its code in Safari.
 // - Automated tests exists in invoice_test.gs
 // - Seasonal configuration points are in the file config.gs
 ///////////////////////////////////////////////////////////////////////////////
